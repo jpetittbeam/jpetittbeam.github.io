@@ -2,25 +2,25 @@ Origin: EVARC
 Label: EVARC
 Suite: stable
 Codename: trixie
-Date: Fri, 13 Nov 2026 18:14:03 UTC
+Date: Thu, 17 Dec 2026 22:20:42 UTC
 Architectures: armhf
 Components: main
 Description: Beam Global - EVARC
 MD5Sum:
- 5b6e68f3b7f61e5c261f10f5f4d334d0 2041 main/binary-armhf/Packages
- b5b5e780e774538f2bb73b6b5a9e22b0 810 main/binary-armhf/Packages.gz
+ 22b46bd3618c1b4af3913fc1e7b20206 2041 main/binary-armhf/Packages
+ 42e98cd8043d268ada04d0385a691d6b 808 main/binary-armhf/Packages.gz
  6fdbeec9e34dd98425e2f1d8e277e9d9 112 main/binary-armhf/Release
  d37c85f02e2586e0ea629c0a8d9d2248 5514 main/Contents-armhf
  148d2e17090c6c14a655c9b4f52c15b3 804 main/Contents-armhf.gz
 SHA1:
- 430fd987c84d3bae279eecfd3399634213b9bb42 2041 main/binary-armhf/Packages
- c8745417a8b5d7d679bf9164f2f26272d8cfbde5 810 main/binary-armhf/Packages.gz
+ b5a25e1b59c1cdaa8ec4dac405a98e09a7bdd24e 2041 main/binary-armhf/Packages
+ d5fe546f5b2d27adf4cd4b9fb8ffa303ca32d15d 808 main/binary-armhf/Packages.gz
  7737edd6554e1ae6ed0756408372133b24188c1a 112 main/binary-armhf/Release
  3a63e69f0366cd9dff05ca6f051ed6d005ad76bb 5514 main/Contents-armhf
  b9d2f082ec4daa73d6173c3760717474e0719982 804 main/Contents-armhf.gz
 SHA256:
- 59cd499c1311b27742099cea381c82e7bde6289640fda0adc527c1b9acb78bc1 2041 main/binary-armhf/Packages
- c74f37f1f43d688cd93b2854dc8aa1ff2c4917ae780451320fa5ccbfe7a7e46f 810 main/binary-armhf/Packages.gz
+ 0a1784093160a8024921fee57e3bd9d22736c8ee816aac075e125d12e3a9ea26 2041 main/binary-armhf/Packages
+ d07f523d05fb1e4404a8b315e5ab0bfcd560e16d0043de51b31c7b7fba01d566 808 main/binary-armhf/Packages.gz
  25bfabf1982e97c38fd1e349e4c624d9953807adaebb34d95bb3bf181d24c821 112 main/binary-armhf/Release
  c082048d081d45601739103b22f3c39df4cad2aaaee01433754c94b2f2dd1c9e 5514 main/Contents-armhf
  d851fb24e7f3ec71675aca9f350c4ef34e53546ab096a8e11322711627ca4ff0 804 main/Contents-armhf.gz
