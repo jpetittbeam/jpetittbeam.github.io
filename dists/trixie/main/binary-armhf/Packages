@@ -1,16 +1,16 @@
 Package: evarc
-Version: 1.2.57
+Version: 1.2.58
 Maintainer: Beam Global <james.petitt@beamforall.com>
 Depends: screen,python3,python3-pip,telnet
 Architecture: armhf
 Homepage: https://github.com/jpetittbeam/EVARC
 Priority: standard
 Section: application
-Filename: pool/main/e/evarc/evarc_1.2.57_armhf.deb
-Size: 64992
-SHA256: 9844919178f4233cdb80fd8a0b7d6df2daa95201061f50ecd9dc167d3eb4a6b0
-SHA1: 7c279bd0c7a15748ff4dfe522f7ebb4378a93262
-MD5sum: dc99283f06144ea0c6a8f6509fcb6f05
+Filename: pool/main/e/evarc/evarc_1.2.58_armhf.deb
+Size: 948628
+SHA256: 2c1bb2f454be788e5f56a030fe522fd10bc0c4e2f94f10182fce752840d073a6
+SHA1: b2ddce0e3478ae14d4c0f491e3a5b8ec72f3ec50
+MD5sum: b3ad9b3d16ba9d80f7c0818d904bf9e7
 Description: EVARC product software - Beam Global
 
 Package: evarc-keys

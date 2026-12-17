@@ -2,25 +2,25 @@ Origin: EVARC
 Label: EVARC
 Suite: stable
 Codename: trixie
-Date: Thu, 17 Dec 2026 22:53:20 UTC
+Date: Thu, 17 Dec 2026 23:32:34 UTC
 Architectures: armhf
 Components: main
 Description: Beam Global - EVARC
 MD5Sum:
- 1f425cb1d826c13d99bf3eb9a3cfac13 2041 main/binary-armhf/Packages
- 5032f168dc44df4ceb621392bf9c0cf4 810 main/binary-armhf/Packages.gz
+ d020d3dcd0ddf4874d48cf574fcf1556 2042 main/binary-armhf/Packages
+ 2a02dbd03804c7718fa292fa75151d0b 809 main/binary-armhf/Packages.gz
  6fdbeec9e34dd98425e2f1d8e277e9d9 112 main/binary-armhf/Release
- d37c85f02e2586e0ea629c0a8d9d2248 5514 main/Contents-armhf
- 148d2e17090c6c14a655c9b4f52c15b3 804 main/Contents-armhf.gz
+ 5c0d167b310480c9c01f58993c3e6855 7597 main/Contents-armhf
+ 64b4cce2723606072f9af226de2ed112 1182 main/Contents-armhf.gz
 SHA1:
- b0b36ba1e510df44ed8035dd73599f5579c4d6a8 2041 main/binary-armhf/Packages
- 21445370f4701a4323ecae4da320f73b8b5e3aab 810 main/binary-armhf/Packages.gz
+ 0eb11daf6fcfaa2a82fe080b16263f6dda44271a 2042 main/binary-armhf/Packages
+ 02bbea1153ef82214168e8a0bd12a6ec66066e02 809 main/binary-armhf/Packages.gz
  7737edd6554e1ae6ed0756408372133b24188c1a 112 main/binary-armhf/Release
- 3a63e69f0366cd9dff05ca6f051ed6d005ad76bb 5514 main/Contents-armhf
- b9d2f082ec4daa73d6173c3760717474e0719982 804 main/Contents-armhf.gz
+ ceb743a23ba3b9af35dcde997e2f15db8cf28646 7597 main/Contents-armhf
+ f54a608166b04fe3bee71978ae8be28a9bc98a7b 1182 main/Contents-armhf.gz
 SHA256:
- 8f2c53274b9fffa58e1b3d70e895ac5020a3974770cb80530575b8f01f34da19 2041 main/binary-armhf/Packages
- 031eb5298d502a0a38af9ceb31f71ff9d6a80c3cc14bef86b256bb4c6bcfeb41 810 main/binary-armhf/Packages.gz
+ 9dd52b6e7cb48dc8fe2887e5a6baac14fe86caa0d380c562a36d689230462d17 2042 main/binary-armhf/Packages
+ 8d85a249cbe334bc2a13b8918d50028088ed54a5864b5cfd4eda78f0e9b27bc2 809 main/binary-armhf/Packages.gz
  25bfabf1982e97c38fd1e349e4c624d9953807adaebb34d95bb3bf181d24c821 112 main/binary-armhf/Release
- c082048d081d45601739103b22f3c39df4cad2aaaee01433754c94b2f2dd1c9e 5514 main/Contents-armhf
- d851fb24e7f3ec71675aca9f350c4ef34e53546ab096a8e11322711627ca4ff0 804 main/Contents-armhf.gz
+ 473e7ae2489523eff4c519c1f2dccc38f1c8a6990e26effe6247869de8ba5268 7597 main/Contents-armhf
+ 7a4bba7695a0a0b021c3bd32bda9c0ac02b1ab0a29fa8c2289ff85c88d91fa56 1182 main/Contents-armhf.gz
